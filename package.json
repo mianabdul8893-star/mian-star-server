@@ -1,0 +1,1 @@
+{"dependencies":{"agora-access-token":"^2.0.4"},"description":"MIAN STAR Agora RTC token server — certificate sirf server secret mein","engines":{"node":">=18"},"main":"server.js","name":"mian-star-agora-token-server","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
